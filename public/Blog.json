@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "question": "What is useState and how does it work in React?",
+    "answer": "The useState hook is a built-in function in React that lets you add state to functional components. It returns a pair: the current state value and a function to update it. When the state is updated using the setter function, the component re-renders with the new value. Example: const [count, setCount] = useState(0);",
+    "date": "2025-07-05"
+  },
+  {
+    "id": 2,
+    "question": "What is the purpose of useEffect in React?",
+    "answer": "The useEffect hook allows you to perform side effects in functional components, such as fetching data, setting up subscriptions, or updating the DOM. It runs after the component renders. You can control how often it runs by providing a dependency array. If the array is empty, it runs once on mount.",
+    "date": "2025-07-05"
+  },
+  {
+    "id": 3,
+    "question": "What is a custom hook in React and when should you use one?",
+    "answer": "A custom hook is a reusable JavaScript function that starts with 'use' and can use other hooks inside it. It lets you extract logic that is shared between multiple components. You should use one when you have repetitive logic across components, such as form handling, API calls, or animations.",
+    "date": "2025-07-05"
+  },
+  {
+    "id": 4,
+    "question": "Difference between controlled and uncontrolled components? Which one is better?",
+    "answer": "In controlled components, form data is handled by React state, and input elements get their value from state and update via onChange. In uncontrolled components, form data is handled by the DOM using refs. Controlled components are more predictable and easier to debug, making them generally preferred in modern React development.",
+    "date": "2025-07-05"
+  },
+  {
+    "id": 5,
+    "question": "Tell us something about useFormStatus() (explore and explain)",
+    "answer": "useFormStatus is a new React hook introduced in React 18 with the experimental 'form actions' API. It provides status information about a form submission, such as whether it's currently submitting. This is useful to disable submit buttons or show loading indicators. It is mainly used in React Server Components with frameworks like Next.js App Router.",
+    "date": "2025-07-05"
+  }
+]
